@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victoria Acheampong | Portfolio</title>
+  <meta name="description" content="Portfolio of Victoria Acheampong, Computer Engineering student at KNUST and freelancer. Projects, skills and contact details.">
+  <meta name="theme-color" content="#2d5be3">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="navbar">
+    <a href="#home" class="logo" aria-label="Victoria Acheampong, home">V<span>A</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" type="button" aria-label="Switch to dark mode">🌙</button>
+      <button id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Hello, I'm</p>
+        <h1>Victoria Acheampong</h1>
+        <h2>I am a <span id="typed">Computer Engineering Student</span><span class="cursor" aria-hidden="true">|</span></h2>
+        <p class="intro">
+          I organise data, build simple systems and design clear, easy-to-use web pages.
+          Explore the work I have done as a student and a freelancer.
+        </p>
+        <div class="hero-buttons">
+          <a href="#work" class="btn primary">View My Work</a>
+          <a href="#contact" class="btn outline">Get In Touch</a>
+        </div>
+        <ul class="quick-facts">
+          <li>🎓 KNUST, Computer Engineering</li>
+          <li>💼 Freelancer</li>
+          <li>📍 Amasaman, Ghana</li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <!-- Put your picture in the same folder and name it photo.jpg -->
+        <img src="photo.jpg" alt="Photo of Victoria Acheampong"
+             onerror="this.style.display='none'; document.getElementById('fallback').style.display='flex';">
+        <div id="fallback" class="photo-fallback" aria-hidden="true">VA</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am an 18-year-old first-year student of Computer Engineering at the
+            Kwame Nkrumah University of Science and Technology (KNUST). I balance my studies
+            with freelance work, which has taught me responsibility, time management and how to
+            deliver on my promises.
+          </p>
+          <p>
+            I enjoy reading, watching movies and meeting people from all walks of life. I like work that
+            is clear, organised and useful to the people who use it.
+          </p>
+          <ul class="values">
+            <li><strong>Organised:</strong> I keep data, files and schedules in order.</li>
+            <li><strong>Reliable:</strong> I deliver on time, even with a busy timetable.</li>
+            <li><strong>Curious:</strong> I am always learning new tools and skills.</li>
+          </ul>
+        </div>
+        <ul class="info-list">
+          <li><strong>Full Name:</strong> Victoria Acheampong</li>
+          <li><strong>Course:</strong> Computer Engineering</li>
+          <li><strong>Level:</strong> Level 100</li>
+          <li><strong>School:</strong> KNUST, College of Engineering</li>
+          <li><strong>Phone:</strong> <a href="tel:+233599596100">+233 599 596 100</a></li>
+          <li><strong>Email:</strong> <a href="mailto:victoriaacheampongsimms@gmail.com">victoriaacheampongsimms@gmail.com</a></li>
+          <li><strong>Location:</strong> Amasaman, Ghana</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK / PROJECTS -->
+    <section id="work" class="section reveal">
+      <h2 class="section-title">My Work</h2>
+      <p class="section-lead">A selection of what I have done as a freelancer and as a student.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="freelance" aria-pressed="false">Freelance</button>
+        <button type="button" class="filter" data-filter="academic" aria-pressed="false">Academic</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+      </div>
+
+      <div class="projects">
+
+        <article class="project" data-category="freelance">
+          <div class="project-top"><span class="badge">Freelance</span><span class="project-icon" aria-hidden="true">🗄️</span></div>
+          <h3>Client Records &amp; Database Management</h3>
+          <p>Organised client information and records using CRMs and databases, so details are easy to find and always up to date.</p>
+          <dl class="project-meta">
+            <div><dt>My role</dt><dd>Freelancer</dd></div>
+            <div><dt>Result</dt><dd>Clear, searchable records</dd></div>
+          </dl>
+          <ul class="chips"><li>CRM</li><li>Databases</li><li>Data organisation</li></ul>
+        </article>
+
+        <article class="project" data-category="freelance">
+          <div class="project-top"><span class="badge">Freelance</span><span class="project-icon" aria-hidden="true">⚙️</span></div>
+          <h3>Workflow Automation</h3>
+          <p>Set up automations that take over repeated tasks, saving time and reducing mistakes.</p>
+          <dl class="project-meta">
+            <div><dt>My role</dt><dd>Freelancer</dd></div>
+            <div><dt>Result</dt><dd>Less time on repeated work</dd></div>
+          </dl>
+          <ul class="chips"><li>Automation</li><li>Problem solving</li><li>Efficiency</li></ul>
+        </article>
+
+        <article class="project" data-category="freelance">
+          <div class="project-top"><span class="badge">Freelance</span><span class="project-icon" aria-hidden="true">📅</span></div>
+          <h3>Scheduling &amp; Document Management</h3>
+          <p>Planned tasks, deadlines and appointments, and created and organised files, folders and professional documents.</p>
+          <dl class="project-meta">
+            <div><dt>My role</dt><dd>Freelancer</dd></div>
+            <div><dt>Result</dt><dd>Work delivered on time</dd></div>
+          </dl>
+          <ul class="chips"><li>Scheduling</li><li>Documents</li><li>File organisation</li></ul>
+        </article>
+
+        <article class="project" data-category="web academic">
+          <div class="project-top"><span class="badge">Web</span><span class="project-icon" aria-hidden="true">💻</span></div>
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and built this website from scratch. It works on phones and computers, has a dark mode, and is easy to navigate by touch or keyboard.</p>
+          <dl class="project-meta">
+            <div><dt>My role</dt><dd>Designer &amp; developer</dd></div>
+            <div><dt>Result</dt><dd>A responsive, accessible site</dd></div>
+          </dl>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>UI/UX</li></ul>
+        </article>
+
+        <article class="project" data-category="academic">
+          <div class="project-top"><span class="badge">Academic</span><span class="project-icon" aria-hidden="true">🔬</span></div>
+          <h3>Laboratory Practicals</h3>
+          <p>Carried out hands-on laboratory practicals in my engineering course, applying what I learn in lectures and working carefully with results.</p>
+          <dl class="project-meta">
+            <div><dt>My role</dt><dd>Student engineer</dd></div>
+            <div><dt>Result</dt><dd>Theory applied in practice</dd></div>
+          </dl>
+          <ul class="chips"><li>Practical work</li><li>Attention to detail</li></ul>
+        </article>
+
+        <article class="project" data-category="academic">
+          <div class="project-top"><span class="badge">Academic</span><span class="project-icon" aria-hidden="true">👥</span></div>
+          <h3>Group Projects</h3>
+          <p>Worked with classmates to plan, share tasks and finish projects together, building strong teamwork and communication.</p>
+          <dl class="project-meta">
+            <div><dt>My role</dt><dd>Team member</dd></div>
+            <div><dt>Result</dt><dd>Projects completed as a team</dd></div>
+          </dl>
+          <ul class="chips"><li>Teamwork</li><li>Communication</li><li>Planning</li></ul>
+        </article>
+
+      </div>
+      <p id="noProjects" class="no-projects" hidden>No projects in this category yet.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section reveal">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skill-group">
+        <h3>Freelance Skills</h3>
+        <div class="skill-cards">
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">📅</div>
+            <div><h4>Task Scheduling</h4><p>Planning tasks, deadlines and appointments so work is done on time.</p></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">📊</div>
+            <div><h4>Data Organisation &amp; Management</h4><p>Organising, tracking and managing data accurately.</p></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">📁</div>
+            <div><h4>File &amp; Folder Organisation</h4><p>Creating, organising and sharing files in a clear structure.</p></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">📝</div>
+            <div><h4>Document Creation &amp; Formatting</h4><p>Producing clear, professional documents.</p></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">⚙️</div>
+            <div><h4>Automation</h4><p>Setting up workflows that save time on repeated tasks.</p></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">🤝</div>
+            <div><h4>CRM Management</h4><p>Managing client information and records in one place.</p></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">🗄️</div>
+            <div><h4>Database Management</h4><p>Storing and organising data so it is easy to find.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Academic &amp; Teamwork</h3>
+        <ul class="tags">
+          <li>Laboratory Practicals</li><li>Group Projects</li><li>Teamwork</li><li>Problem Solving</li><li>Communication</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Web Design &amp; Development (Learning)</h3>
+        <ul class="tags">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Design</li><li>UI/UX</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BACKGROUND -->
+    <section id="background" class="section reveal">
+      <h2 class="section-title">Background</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="col-title">Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="date">Ongoing</span>
+              <h4>Freelancer</h4>
+              <p>Working independently alongside my studies. What I do:</p>
+              <ul>
+                <li>Schedule and manage tasks, deadlines and appointments</li>
+                <li>Organise and manage data accurately</li>
+                <li>Create and organise files and folders</li>
+                <li>Create and format clear, professional documents</li>
+                <li>Set up automations to save time on repeated tasks</li>
+                <li>Manage client records using CRMs and databases</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="col-title">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="date">2026 – Present</span>
+              <h4>BSc. Computer Engineering</h4>
+              <p>Kwame Nkrumah University of Science and Technology (KNUST), College of Engineering, Department of Computer Engineering.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="date">Previous</span>
+              <h4>Senior High School</h4>
+              <p>Winneba Secondary School. Programme: General Science.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="section-lead">Have a task, a project or an opportunity? Send me a message and I will reply as soon as I can.</p>
+
+      <div class="contact-cards">
+        <a class="card" href="tel:+233599596100"><span class="card-icon" aria-hidden="true">📞</span><span>+233 599 596 100</span></a>
+        <a class="card" href="mailto:victoriaacheampongsimms@gmail.com"><span class="card-icon" aria-hidden="true">✉️</span><span>victoriaacheampongsimms@gmail.com</span></a>
+        <div class="card"><span class="card-icon" aria-hidden="true">📍</span><span>Amasaman, Ghana</span></div>
+      </div>
+
+      <form id="contactForm" class="form" novalidate>
+        <div class="field">
+          <label for="fname">Your name</label>
+          <input type="text" id="fname" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="femail">Your email</label>
+          <input type="email" id="femail" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="fmsg">Your message</label>
+          <textarea id="fmsg" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Victoria Acheampong. All rights reserved.</p>
+  </footer>
+
+  <button id="toTop" class="to-top" type="button" aria-label="Back to top" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
